@@ -1,0 +1,7 @@
+C:\Users\aluno\source\repos\Projeto Vendedores-POO_MVC\Projeto Vendedores-POO_MVC\obj\Debug\Projeto Vendedores-POO_MVC.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\Projeto Vendedores-POO_MVC\Projeto Vendedores-POO_MVC\obj\Debug\Projeto Vendedores-POO_MVC.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\Projeto Vendedores-POO_MVC\Projeto Vendedores-POO_MVC\bin\Debug\Projeto Vendedores-POO_MVC.exe.config
+C:\Users\aluno\source\repos\Projeto Vendedores-POO_MVC\Projeto Vendedores-POO_MVC\bin\Debug\Projeto Vendedores-POO_MVC.exe
+C:\Users\aluno\source\repos\Projeto Vendedores-POO_MVC\Projeto Vendedores-POO_MVC\bin\Debug\Projeto Vendedores-POO_MVC.pdb
+C:\Users\aluno\source\repos\Projeto Vendedores-POO_MVC\Projeto Vendedores-POO_MVC\obj\Debug\Projeto Vendedores-POO_MVC.exe
+C:\Users\aluno\source\repos\Projeto Vendedores-POO_MVC\Projeto Vendedores-POO_MVC\obj\Debug\Projeto Vendedores-POO_MVC.pdb
